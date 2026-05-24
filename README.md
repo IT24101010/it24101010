@@ -1,65 +1,3 @@
-
-Conversation with Gemini
-Generate a eye-catching and modern readme.md file for my github profile . also help me to put in my github profile page
-
-Your GitHub Profile README.md file is ready
-MD icon
- README 
-MD
-
-Here is a preview of the structured, eye-catching, and modern layout designed to perfectly reflect your work across AI engineering, the MERN/Python stack, and your digital production studios.
-
-🛠️ Step-by-Step Guide: How to Put This on Your GitHub Profile Page
-GitHub has a unique feature called a "Special Repository" that lets you display a styled README.md right on your main profile view page. Follow these exact steps to set it up:
-
-Step 1: Create Your Special Profile Repository
-Go to GitHub and make sure you are logged into your account.
-
-In the top-right corner of the page, click the + icon dropdown and select New repository.
-
-Crucial Step: Under Repository name, type your exact GitHub username (all lowercase letters must match exactly).
-
-Example: If your GitHub username is johndoe, the repository name must be johndoe.
-
-You will see a green banner light up below it saying: “You found a secret! [username]/[username] is a special repository that you can use to add a README.md to your GitHub profile.”
-
-Set the repository visibility to Public (it must be Public to show up on your profile).
-
-Check the box that says Add a README file.
-
-Scroll to the bottom and click Create repository.
-
-Step 2: Add and Customize the Code
-Inside your newly created repository, you will see a default README.md file. Click on the pencil icon (Edit this file) in the top right of the file area.
-
-Open the generated README.md file provided in this response. Copy all of its content.
-
-Paste it directly into the GitHub online text editor, replacing everything that was previously there.
-
-Personalize the Placeholders: Look through the text and update these specific template items to match your actual URLs and details:
-
-Replace your-github-username (found inside the image links for the page views and stats cards) with your actual GitHub username.
-
-Replace your.email@example.com with your real professional email contact.
-
-Replace your-linkedin-profile with your custom LinkedIn handle.
-
-Click the Preview tab at the top of the editor to see how cleanly the badge tables, styling alignment, and statistics elements render.
-
-Step 3: Save and Publish
-Once you are satisfied with your adjustments, click the green Commit changes... button in the top right.
-
-Add a short commit description (e.g., "Feat: Initialize professional profile README").
-
-Click Commit changes.
-
-Go directly back to your main public GitHub profile link (e.g., https://github.com/your-username). Your new, highly professional dashboard will now be fully active and beautifully visible to everyone visiting your page!
-
-
-
-
-Gemini is AI and can make mistakes.
-
 # 👋 Ayubowan! I'm a passionate AI Engineer & Full-Stack Developer 🚀
 
 <div align="center">
@@ -152,5 +90,3 @@ I am a second-year **BSc (Hons) in IT** undergraduate specializing in **Artifici
 </p>
 
 📊 *“The best way to predict the future is to build it.”*
-README.md
-Displaying README.md.
